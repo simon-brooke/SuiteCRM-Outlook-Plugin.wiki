@@ -1,5 +1,7 @@
 There's always been a state-transition engine in SuiteCRM-Outlook-Plugin, but it wasn't documented and wasn't policed. In branch `3.0.11-develop` I set out to police state transitions rigorously. I strongly believe that this is the right way to go, but currently legacy ad-hoc tests are fighting with the state-transition engine and the result is unreliability. I've copied some of the STE policing into the `3.0.10-develop` branch and that could be the reason for regressions there.
 
+Nevertheless, it seems to me that the state transition engine is a much better way of controlling transmission than the huge amounts of ad-hoc `Should` functions which have been added over time, primarily because the state transition engine was undocumented and unpoliced.
+
 ## States
 
 States are currently set on a wrapper class around each kind of Outlook item. Outlook isn't really object oriented, but there's a misleading interface to it which looks a bit object oriented; specifically, the different kinds of Outlook item do not inherit from a common superclass, simply because there is no concept of a class hierarchy.
