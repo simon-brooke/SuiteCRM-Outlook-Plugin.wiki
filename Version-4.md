@@ -13,3 +13,5 @@ I believe that the time has come to treat version 3 as a 'proof of concept', rip
 2. [[The state-transition engine is sovereign]];
 3. [[More consistent logging practice]];
 4. [[Aggressive caching]].
+
+An outline of the proposed architecture is given in [[Version 4 architecture]].
