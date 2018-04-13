@@ -1,0 +1,1 @@
+As detailed in the page [[The state-transition engine is sovereign]] I believe the current specification of the state transition mechanism is more or less right, and this should be copied over more or less as is.
