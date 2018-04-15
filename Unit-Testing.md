@@ -1,0 +1,3 @@
+Version 3 was not designed with unit testing in mind, and consequently when I inherited it it had no unit tests at all. It still has very few, partly because the architecture is hard to test. This, of course, makes regressions much harder to track and to correct.
+
+The new design should be as far as possible test driven, with all functionality with the possible exception of user interface (because although mocking clicking on buttons is possible, it is probably doesn't repay the effort involved) comprehensively tested.
