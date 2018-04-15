@@ -1,0 +1,1 @@
+This design is, at this moment, &copy; 2018 Simon Brooke, subject to discussion with SalesAgility.
