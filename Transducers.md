@@ -9,3 +9,5 @@ For Calls and Meetings we have to determine which Appointments should be synchro
 Writing JSON packets in C# is incredibly prolix, at least the way it is done in Version 3. Consequently, transduction in version 3 require 42 separate classes (virtually the whole of the `SuiteCRMClient` package and substantial code in the `Synchroniser` classes in `SuiteCRMAddIn`) and thousands of lines of code. To write it in [Clojure CLR](https://clojure.org/about/clojureclr) would be enormously cleaner and simpler. It's possible that to write it in dynamic C# would have a similar degree of cleanliness. Both approaches are worth evaluating.
 
 While I know that Andrew did a great deal of work on `SuiteCRMClient` and cleaned it up enormously, there are still parts of it which are messy and opaque. If by switching to dynamic objects or Clojure we could do away with the vast bulk of it altogether, I believe that would be a win.
+
+If Clojure CLR is chosen, [this](https://github.com/clojure/clr.data.json) appears to be the appropriate JSON library.
