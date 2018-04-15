@@ -55,3 +55,9 @@ Consequently it's necessary to 'debounce' every event, and to delay transmitting
             return result;
         }
 ```
+
+## Thoughts about handling Outlook events in Version 4
+
+It occurs to me that we probably don't have to handle the `ItemAdded` event at all, and that that will make life a very great deal easier. Every item that is added must inevitably immediately be changed. This also means that when bringing a new item in from CRM, we can instantiate the Wrapper before creating the Outlook object. That way, we can avoid much complicated code.
+
+It also would mean that the transition to `NewFromCRM` would come only from `New`, which would make the State Transition Engine more robust.
